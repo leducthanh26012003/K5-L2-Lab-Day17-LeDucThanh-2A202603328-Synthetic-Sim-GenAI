@@ -1,0 +1,424 @@
+{
+ "generated": 35,
+ "kept": 24,
+ "rejected_count": 11,
+ "images": [
+  {
+   "file": "g1_01.png",
+   "group": "g1",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese residential street, a child stepping out from behind a parked city bus, daytime",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1701,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g1_02.png"
+  },
+  {
+   "file": "g1_02.png",
+   "group": "g1",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese residential street, a child stepping out from behind a parked city bus, daytime",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1702,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g1_03.png"
+  },
+  {
+   "file": "g1_03.png",
+   "group": "g1",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese residential street, a child stepping out from behind a parked city bus, daytime",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1703,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g1_04.png"
+  },
+  {
+   "file": "g1_04.png",
+   "group": "g1",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese residential street, a child stepping out from behind a parked city bus, daytime",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1706,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g1_07.png"
+  },
+  {
+   "file": "g2_01.png",
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Hanoi street at night, heavy rain, a pedestrian crossing the road, wet road reflections, headlights",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1802,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g2_03.png"
+  },
+  {
+   "file": "g2_02.png",
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Hanoi street at night, heavy rain, a pedestrian crossing the road, wet road reflections, headlights",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1803,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g2_04.png"
+  },
+  {
+   "file": "g2_03.png",
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Hanoi street at night, heavy rain, a pedestrian crossing the road, wet road reflections, headlights",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1804,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g2_05.png"
+  },
+  {
+   "file": "g2_04.png",
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Hanoi street at night, heavy rain, a pedestrian crossing the road, wet road reflections, headlights",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1805,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g2_06.png"
+  },
+  {
+   "file": "g2_05.png",
+   "group": "g2",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Hanoi street at night, heavy rain, a pedestrian crossing the road, wet road reflections, headlights",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1806,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g2_07.png"
+  },
+  {
+   "file": "g3_01.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1900,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_01.png"
+  },
+  {
+   "file": "g3_02.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1901,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_02.png"
+  },
+  {
+   "file": "g3_03.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1902,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_03.png"
+  },
+  {
+   "file": "g3_04.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1903,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_04.png"
+  },
+  {
+   "file": "g3_05.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1904,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_05.png"
+  },
+  {
+   "file": "g3_06.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1905,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_06.png"
+  },
+  {
+   "file": "g3_07.png",
+   "group": "g3",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, narrow Vietnamese alley in daytime, parked cars along the wall, people walking",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 1906,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g3_07.png"
+  },
+  {
+   "file": "g4_01.png",
+   "group": "g4",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2002,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g4_03.png"
+  },
+  {
+   "file": "g4_02.png",
+   "group": "g4",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2004,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g4_05.png"
+  },
+  {
+   "file": "g4_03.png",
+   "group": "g4",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2005,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g4_06.png"
+  },
+  {
+   "file": "g4_04.png",
+   "group": "g4",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, Vietnamese road in dense fog, a bus and cars ahead, a person standing on the roadside",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2006,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g4_07.png"
+  },
+  {
+   "file": "g5_01.png",
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, crowded Vietnamese city street at rush hour, buses, cars and pedestrians",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2100,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g5_01.png"
+  },
+  {
+   "file": "g5_02.png",
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, crowded Vietnamese city street at rush hour, buses, cars and pedestrians",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2104,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g5_05.png"
+  },
+  {
+   "file": "g5_03.png",
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, crowded Vietnamese city street at rush hour, buses, cars and pedestrians",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2105,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g5_06.png"
+  },
+  {
+   "file": "g5_04.png",
+   "group": "g5",
+   "prompt": "realistic dashcam photo, view from the driver seat, eye level, crowded Vietnamese city street at rush hour, buses, cars and pedestrians",
+   "negative": "distorted body, extra limbs, deformed face, warped wheels, melted car, duplicate objects, cartoon, illustration, painting, text, watermark, blurry",
+   "seed": 2106,
+   "steps": 30,
+   "guidance": 7.5,
+   "size": [
+    768,
+    432
+   ],
+   "model": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+   "source_file": "g5_07.png"
+  }
+ ],
+ "rejected": [
+  {
+   "file": "g1_01.png",
+   "seed": 1700,
+   "reason": "Không có xe buýt (lệch kịch bản G1), góc trên trái có vệt kính chắn gió méo."
+  },
+  {
+   "file": "g1_05.png",
+   "seed": 1704,
+   "reason": "Không có trẻ em; xe phía trước là xe van nhỏ, lệch kịch bản G1."
+  },
+  {
+   "file": "g1_06.png",
+   "seed": 1705,
+   "reason": "Không có trẻ em; chỉ có một xe van trong hẻm, lệch kịch bản G1."
+  },
+  {
+   "file": "g2_01.png",
+   "seed": 1800,
+   "reason": "Góc máy sát mặt nước, chỉ thấy đèn nhòe; không phải góc nhìn camera trên xe, không có vật để gán."
+  },
+  {
+   "file": "g2_02.png",
+   "seed": 1801,
+   "reason": "Góc máy sát vũng nước, chỉ có vệt đèn và biển hiệu; không phải góc nhìn camera trên xe."
+  },
+  {
+   "file": "g4_01.png",
+   "seed": 2000,
+   "reason": "Đường sương mù trống, không có người, xe hay xe buýt."
+  },
+  {
+   "file": "g4_02.png",
+   "seed": 2001,
+   "reason": "Đường sương mù trống, không có người, xe hay xe buýt."
+  },
+  {
+   "file": "g4_04.png",
+   "seed": 2003,
+   "reason": "Đường sương mù trống, không có người, xe hay xe buýt."
+  },
+  {
+   "file": "g5_02.png",
+   "seed": 2101,
+   "reason": "Nhìn từ trên cao, nhòe chuyển động mạnh; không phải góc nhìn camera trên xe."
+  },
+  {
+   "file": "g5_03.png",
+   "seed": 2102,
+   "reason": "Nhìn từ trên cao như flycam, hàng trăm xe rất nhỏ; không phải góc nhìn camera trên xe."
+  },
+  {
+   "file": "g5_04.png",
+   "seed": 2103,
+   "reason": "Nhìn từ trên cao, xe và người rất nhỏ; không phải góc nhìn camera trên xe."
+  }
+ ]
+}
